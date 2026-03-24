@@ -1,0 +1,125 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "Title": "Stock Market Prediction Using Machine Learning",
+      "Description": "Collected and processed historical OHLC stock market data using the yfinance API, performing data cleaning, normalization, and feature engineering for trend analysis. Developed predictive machine learning models to forecast price movements using technical indicators such as moving averages and returns. Visualized market behaviour through candlestick charts, volatility analysis, and correlation plots to interpret patterns and evaluate model performance.",
+      "Features": [
+        "Historical OHLC data processing using yfinance API",
+        "Predictive machine learning models for forecasting",
+        "Market behavior visualization using candlestick charts",
+        "Volatility analysis and correlation plots"
+      ],
+      "Img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=800",
+      "Link": "https://github.com/JavedKhan93/Stock-Predictive_Analytics",
+      "Github": "https://github.com/JavedKhan93/Stock-Predictive_Analytics",
+      "TechStack": [
+        "Python",
+        "Scikit-learn",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "yfinance"
+      ]
+    },
+    {
+      "id": "2",
+      "Title": "IPL Analytics Dashboard",
+      "Description": "Designed and developed an interactive Power BI dashboard analyzing multi-season IPL data to evaluate team performance, player statistics, match outcomes, and venue trends. Created advanced DAX measures such as win percentage, run rate comparison, and season-wise KPIs enabling dynamic performance tracking. Implemented slicers, drilldowns, and interactive visualizations to enhance usability and support real-time analytical exploration for sports insights.",
+      "Features": [
+        "Interactive Power BI dashboard for IPL data analysis",
+        "Multi-season analytics for teams, players, and venues",
+        "Advanced DAX measures for KPIs",
+        "Dynamic performance tracking with interactive slicers"
+      ],
+      "Img": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&q=80&w=800",
+      "Link": "https://www.linkedin.com/posts/javed-ahmed-khan_powerbi-dataanalytics-cricketanalytics-activity-7405112926765957120-TDCL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAERiqIgBxCWPfhFu_BoPGrhd8rgOV29ymos",
+      "Github": "https://github.com/JavedKhan93",
+      "TechStack": [
+        "Power BI",
+        "DAX",
+        "Excel"
+      ]
+    },
+    {
+      "id": "3",
+      "Title": "Invoice Analyzer System & AI Chatbot",
+      "Description": "Built an automated invoice processing system using OCR and image preprocessing techniques to extract key fields such as invoice number, date, and total amount. Implemented regex-based validation and data structuring pipelines achieving over 90% text extraction accuracy. Developed a Streamlit interface and export functionality to generate structured CSV outputs for financial reporting and audit workflows.",
+      "Features": [
+        "Automated invoice processing with OCR",
+        "High accuracy text extraction pipeline",
+        "Regex-based validation for invoice records",
+        "Streamlit interface and structured CSV generation"
+      ],
+      "Img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800",
+      "Link": "https://ai-invoice-analyzer87.netlify.app/",
+      "Github": "https://github.com/JavedKhan93/AI-Document-Analyzer-OCR?tab=readme-ov-file",
+      "TechStack": [
+        "Python",
+        "OpenCV",
+        "Tesseract OCR",
+        "Streamlit"
+      ]
+    },
+    {
+      "id": "4",
+      "Title": "Airbnb EDA Analysis",
+      "Description": "Performed comprehensive exploratory data analysis (EDA) on a dataset of 20K+ records by handling missing values, outliers, and feature transformations to identify key factors influencing price variation and demand patterns. Built insightful visualizations including correlation heatmaps, distribution plots, and comparative category charts to communicate actionable insights for data-driven decision making.",
+      "Features": [
+        "Data cleaning of 20K+ Airbnb records",
+        "Exploratory Data Analysis and Feature Transformation",
+        "Identification of demand and pricing factors",
+        "Correlation heatmaps and data visualizations"
+      ],
+      "Img": "https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&q=80&w=800",
+      "Link": "https://github.com/JavedKhan93/Airbnb-EDA-Analysis",
+      "Github": "https://github.com/JavedKhan93/Airbnb-EDA-Analysis",
+      "TechStack": [
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn"
+      ]
+    },
+    {
+      "id": "5",
+      "Title": "Restaurant Website",
+      "Description": "Constructed a fully responsive restaurant website improving browsing experience for customers. Incorporated reservations, menu filtering, and sliders increasing user engagement by 40%. Optimized UI performance ensures smooth navigation across desktops and mobile devices.",
+      "Features": [
+        "Fully responsive modern UI",
+        "Reservations integration",
+        "Interactive menu filtering and sliders",
+        "Performance optimization across devices"
+      ],
+      "Img": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800",
+      "Link": "https://github.com/JavedKhan93/restaurant",
+      "Github": "https://github.com/JavedKhan93/restaurant",
+      "TechStack": [
+        "HTML",
+        "JavaScript",
+        "CSS"
+      ]
+    },
+    {
+      "id": "6",
+      "Title": "Live Weather App",
+      "Description": "Developed a feature-rich Android weather application using Kotlin and XML, integrating REST APIs via Retrofit to retrieve real-time weather and forecast data, dynamic UI themes that adapt to weather conditions. Implemented advanced user features city search, location-based weather retrieval, and scheduled weather reminders, along with Messaging for push notifications to enhance user engagement. Structured the app with modular components and optimized API calls.",
+      "Features": [
+        "Real-time weather tracking via REST APIs",
+        "Dynamic UI themes adapting to weather",
+        "Firebase Cloud Messaging for personalized tracking",
+        "Modular architecture and responsive state management"
+      ],
+      "Img": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&q=80&w=800",
+      "Link": "https://github.com/JavedKhan93",
+      "Github": "https://github.com/JavedKhan93",
+      "TechStack": [
+        "Kotlin",
+        "Firebase",
+        "Retrofit",
+        "REST APIs"
+      ]
+    }
+  ]
+}

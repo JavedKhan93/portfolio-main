@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://javedahmedkhan.vercel.app/sitemap.xml 
