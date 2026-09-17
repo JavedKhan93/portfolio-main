@@ -62,7 +62,7 @@ To run this portfolio locally on your machine:
    ```bash
    npm run dev
    ```
-5. **View the live app** at `http://localhost:5173/`
+5. **View the live app** at `https://portfolio-main-rho-rosy.vercel.app/`
 
 ## 📬 Contact
 - **LinkedIn:** [Javed Ahmed Khan](https://linkedin.com/in/javed-ahmed-khan)
